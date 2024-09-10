@@ -8,3 +8,23 @@
 
 
 # DB設計
+
+## usersテーブル
+| カラム | その他 |
+| ---- | ---- |
+| id | プライマリー |
+| name | ユニーク (ログイン機能を実装する余裕がない場合), not null |
+| introduction | not null |
+| iconNum | not null |
+| githubUrl |  |
+| xUrl |  |
+
+## productsテーブル
+| カラム | その他 |
+| ---- | ---- |
+| id | プライマリー |
+| userName | 外部キー, not null, ログイン機能が実装できたらuserIdにしたい |
+| url | not null |
+| description | not null |
+
+
