@@ -1,10 +1,12 @@
 # API設計
 | メソッド | エンドポイント | 機能 | その他 |
 | ---- | ---- | ---- | ---- |
-| GET | /users?page=2&limit=20 | (ページ数と上限数で指定した) ユーザーの自己紹介情報を取得する | pageとlimitがない場合は全レコードを取得する |
-| POST | /users | ユーザーの自己紹介情報を作成・更新する | bodyにuser_name, introduction, icon_num (github_url, x_urlは任意) を含める |
+| GET | /profiles?page=2&limit=20 | (ページ数と上限数で指定した) ユーザーの自己紹介情報を取得する | pageとlimitがない場合は全レコードを取得する |
+| GET | /profiles/{name} | ユーザ名で指定したユーザーの自己紹介情報を取得する | {name}にはユーザ名を指定する |
+| POST | /profiles | ユーザーの自己紹介情報を作成・更新する | bodyにuser_name, introduction, icon_num (github_url, x_urlは任意) を含める |
 | GET | /products?page=2&limit=20 | (ページ数と上限数で指定した) 自信のある成果物情報を取得する | pageとlimitがない場合は全レコードを取得する |
 | POST | /products | 自信のある成果物情報を作成・更新する | bodyにuser_name, url, description, icon_num を含める |
+| GET | /products/{user_name} | ユーザ名で指定したユーザーの自己紹介情報を取得する | {user_name}にはユーザ名を指定する |
 
 
 # DB設計
