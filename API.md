@@ -31,4 +31,10 @@
 | url | not null |
 | description | not null |
 
-
+## commentsテーブル
+| カラム | その他 |
+| ---- | ---- |
+| id | プライマリー |
+| productId | 外部キー, not null |
+| userName | 外部キー, not null |
+| message | not null |
