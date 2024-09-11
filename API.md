@@ -8,7 +8,7 @@
 | GET | /products/{user_name} | ユーザ名で指定したユーザーの自己紹介情報を取得する | {user_name}にはユーザ名を指定する |
 | POST | /products | 自信のある成果物情報を作成・更新する | bodyにuser_name, url, description, icon_num を含める <br> descriptionは1文字以上で200文字以下 |
 | GET | /comments/{product_id} | 成果物IDで指定したすべてのコメント情報を取得する | {product_id}には成果物IDを指定する |
-| POST | /products | 自信のある成果物情報を作成・更新する | bodyにproduct_id, message を含める <br> messageは1文字以上で100文字以下 |
+| POST | /comments | 成果物IDに対するコメントを作成する | bodyにproduct_id, message を含める <br> messageは1文字以上で100文字以下 |
 
 
 # DB設計
