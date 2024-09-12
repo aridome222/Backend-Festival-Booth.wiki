@@ -48,6 +48,7 @@
 | ---- | ---- |
 | id | プライマリー |
 | product_id | 外部キー, not null |
+| user_name | 外部キー |
 | message | not null |
 
 *認証を実装できたら、commentsテーブルにuserIDカラムを追加したい
