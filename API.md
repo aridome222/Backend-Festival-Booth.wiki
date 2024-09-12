@@ -17,11 +17,18 @@
 
 # DB設計
 
+## accountsテーブル
+| カラム | その他 |
+| ---- | ---- |
+| id | プライマリー |
+| name | ユニーク, not null |
+| password | not null |
+
 ## profilesテーブル
 | カラム | その他 |
 | ---- | ---- |
 | id | プライマリー |
-| name | ユニーク (ログイン機能を実装する余裕がない場合), not null |
+| name | ユニーク, not null |
 | introduction | not null |
 | icon_num | not null |
 | github_url |  |
@@ -32,7 +39,7 @@
 | ---- | ---- |
 | id | プライマリー |
 | title | not null |
-| user_name | 外部キー, not null, ログイン機能が実装できたらuser_idにしたい |
+| user_name | 外部キー, not null |
 | url | not null |
 | description | not null |
 
