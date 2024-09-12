@@ -19,16 +19,16 @@
 | id | プライマリー |
 | name | ユニーク (ログイン機能を実装する余裕がない場合), not null |
 | introduction | not null |
-| iconNum | not null |
-| githubUrl |  |
-| xUrl |  |
+| icon_num | not null |
+| github_url |  |
+| x_url |  |
 
 ## productsテーブル
 | カラム | その他 |
 | ---- | ---- |
 | id | プライマリー |
 | title | not null |
-| userName | 外部キー, not null, ログイン機能が実装できたらuserIdにしたい |
+| user_name | 外部キー, not null, ログイン機能が実装できたらuser_idにしたい |
 | url | not null |
 | description | not null |
 
@@ -36,7 +36,7 @@
 | カラム | その他 |
 | ---- | ---- |
 | id | プライマリー |
-| productID | 外部キー, not null |
+| product_id | 外部キー, not null |
 | message | not null |
 
 *認証を実装できたら、commentsテーブルにuserIDカラムを追加したい
