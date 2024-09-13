@@ -13,7 +13,7 @@
 | GET | /comments/{product_id} | 成果物IDで指定したすべてのコメント情報を取得する | {product_id}には成果物IDを指定する |
 | POST | /comments | 成果物IDに対するコメントを作成する | bodyにproduct_id, message を含める <br> messageは1文字以上で100文字以下 |
 
-*POST /login以外のすべてのPOSTを用いるエンドポイントは、ログイン状態でないと使えない
+*POST /login以外のすべてのPOSTを用いるエンドポイント、および、GET /loginのエンドポイントは、ログイン状態でないと使えない
 
 
 # DB設計
