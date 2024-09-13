@@ -1,7 +1,7 @@
 # API設計
 | メソッド | エンドポイント | 機能 | その他 |
 | ---- | ---- | ---- | ---- |
-| POST | /accounts | ユーザーの新規追加 | bodyにname, passwordを含める |
+| POST | /accounts | ユーザーの新規追加 | bodyにname, passwordを含める <br> nameは1文字以上で20文字以下 |
 | POST | /login | ユーザー名とパスワードでログインする | bodyにname, passwordを含める　<br> cookieにjwtを付加して返す |
 | GET | /login | ログイン状態を判定する |  |
 | GET | /profiles?page=2&limit=20 | (ページ数と上限数で指定した) すべてのユーザーの自己紹介情報を取得する | pageとlimitがない場合は全レコードを取得する |
