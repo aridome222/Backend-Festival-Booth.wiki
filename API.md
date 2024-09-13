@@ -12,7 +12,6 @@
 | POST | /products | 自信のある成果物情報を作成・更新する | bodyにuser_name, title, url, (descriptionは任意) を含める <br> titleは1文字以上で50文字以下 <br> descriptionは1文字以上で200文字以下 |
 | GET | /comments/{product_id} | 成果物IDで指定したすべてのコメント情報を取得する | {product_id}には成果物IDを指定する |
 | POST | /comments | 成果物IDに対するコメントを作成する | bodyにproduct_id, message を含める <br> messageは1文字以上で100文字以下 |
-| GET | /auth/health | 認証ミドルウェアの確認用 |  |
 
 
 # DB設計
