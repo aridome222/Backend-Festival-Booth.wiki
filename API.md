@@ -7,7 +7,7 @@
 | GET | /profiles?page=2&limit=20 | (ページ数と上限数で指定した) すべてのユーザーの自己紹介情報を取得する | pageとlimitがない場合は全レコードを取得する |
 | GET | /profiles/{name} | ユーザ名で指定したユーザーの自己紹介情報を取得する | {name}にはユーザ名を指定する |
 | POST | /profiles | ユーザーの自己紹介情報を作成・更新する | bodyにintroduction, icon_num, (github_url, x_urlは任意) を含める <br> introductionは1文字以上で200文字以下 |
-| POST | /groups | アンケート結果であるグループを保存する | bodyにgroupを含める |
+| POST | /answers | アンケート結果を保存する | bodyにanswerを含める |
 | GET | /products?page=2&limit=20 | (ページ数と上限数で指定した) すべての自信のある成果物情報を取得する | pageとlimitがない場合は全レコードを取得する |
 | GET | /products/{user_name} | ユーザ名で指定したユーザーの自信のある成果物情報を取得する | {user_name}にはユーザ名を指定する |
 | POST | /products | 自信のある成果物情報を作成・更新する | bodyにtitle, url, (descriptionは任意) を含める <br> titleは1文字以上で50文字以下 <br> descriptionは1文字以上で200文字以下 |
@@ -25,7 +25,7 @@
 | id | プライマリー |
 | name | ユニーク, not null |
 | password | not null |
-| group | アンケート結果のグループ (絶対ここに入れるべきではない気がする) |
+| answer | アンケート結果のグループ (絶対ここに入れるべきではない気がする) |
 
 ## profilesテーブル
 | カラム | その他 |
