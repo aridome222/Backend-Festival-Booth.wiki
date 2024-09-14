@@ -24,6 +24,7 @@
 | id | プライマリー |
 | name | ユニーク, not null |
 | password | not null |
+| group | アンケート結果のグループ (絶対ここに入れるべきではない気がする) |
 
 ## profilesテーブル
 | カラム | その他 |
